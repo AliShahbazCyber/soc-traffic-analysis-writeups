@@ -1,0 +1,40 @@
+# ──────────────────────────────────────────────
+# NEVER commit packet captures or malware samples
+# Source files stay on the analysis VM only.
+# Write-ups link to malware-traffic-analysis.net instead.
+# ──────────────────────────────────────────────
+
+# Packet captures
+*.pcap
+*.pcapng
+*.cap
+
+# Archives (MTA exercise downloads are password-protected zips)
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Malware samples / artefacts
+*.exe
+*.dll
+*.bin
+*.msi
+*.dat
+*.hta
+*.vbs
+*.ps1
+*.js
+*.docm
+*.xlsm
+
+# Site answer PDFs — analysis must be my own
+*.pdf
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*~
